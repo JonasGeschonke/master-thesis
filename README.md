@@ -1,3 +1,4 @@
+> **_NOTE:_**  The thesis and its corresponding work has been submitted and is pending evaluation. All work is under the CC-NC-SA license and needs to be treated as such.
 # Master-Thesis Monorepo
 You'll find all the required codebases, results and corpora data within this repository. The data is quite large so clone / download with that in mind.
 ## Backend
